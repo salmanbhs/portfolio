@@ -569,6 +569,7 @@ footer {
             <li><b>Public partner API</b> — versioned REST API with API-key auth and automated integration tests.</li>
             <li><b>Analytics &amp; observability</b> — BigQuery / Dataform reporting, Prometheus metrics, OpenTelemetry on Azure Monitor.</li>
             <li><b>DevOps</b> — Docker, PM2 clustering, CI/CD to Azure App Services and Static Web Apps.</li>
+            <li><b>AI tooling</b> — internal MCP (Model Context Protocol) servers over BigQuery and MongoDB, plus agent skill definitions that standardise AI-assisted development across the codebase.</li>
           </ul>
           <div class="tags">
             <span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">MongoDB</span>
@@ -735,6 +736,16 @@ footer {
         <div class="bar" data-tech="React Native"><div class="bar-top"><span>React Native</span><span>Advanced</span></div><div class="track"><div class="fill" data-w="82"></div></div></div>
         <div class="bar"><div class="bar-top"><span>Flutter</span><span>Intermediate</span></div><div class="track"><div class="fill" data-w="70"></div></div></div>
         <div class="pills"><span class="pill">React</span><span class="pill">Ionic</span><span class="pill">SCSS</span></div>
+      </div>
+
+      <div class="skill-card reveal" data-d="1">
+        <h3><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/><circle cx="12" cy="12" r="3.4"/></svg> AI &amp; Agents</h3>
+        <div class="pills">
+          <span class="pill">Model Context Protocol</span><span class="pill">MCP servers</span>
+          <span class="pill">Agent skills</span><span class="pill">Context design</span>
+          <span class="pill">LLM-assisted delivery</span><span class="pill">Copilot / Claude Code</span>
+          <span class="pill">Dataform</span><span class="pill">ML pipelines</span>
+        </div>
       </div>
 
       <div class="skill-card reveal" data-d="1">
@@ -981,7 +992,7 @@ footer {
   });
 
   /* ---- typewriter ---- */
-  var roles = ["Senior Software Engineer", "Backend Architect", "Node.js & MongoDB", "Angular Front-End", "Azure Cloud & DevOps"];
+  var roles = ["Senior Software Engineer", "Backend Architect", "Node.js & MongoDB", "AI & Agent Tooling", "Angular Front-End", "Azure Cloud & DevOps"];
   var el = document.getElementById("typed");
   if (reduce) {
     el.textContent = roles[0];
