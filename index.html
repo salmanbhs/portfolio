@@ -394,6 +394,10 @@ h1 .grad {
   transition:width 1.3s cubic-bezier(.2,.8,.2,1);
 }
 .pills { display:flex; flex-wrap:wrap; gap:7px; margin-top:6px; }
+.feat { list-style:none; display:grid; gap:13px; }
+.feat li { position:relative; padding-left:20px; font-size:.86rem; color:var(--muted); line-height:1.5; }
+.feat li::before { content:"▸"; position:absolute; left:0; top:1px; color:var(--accent); font-size:.85rem; }
+.feat b { display:block; color:var(--text); font-weight:600; font-size:.92rem; margin-bottom:1px; }
 .pill {
   font-size:.78rem; padding:5px 13px; border-radius:999px;
   background:var(--surface); border:1px solid var(--line); color:var(--muted);
@@ -740,12 +744,12 @@ footer {
 
       <div class="skill-card reveal" data-d="1">
         <h3><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/><circle cx="12" cy="12" r="3.4"/></svg> AI &amp; Agents</h3>
-        <div class="pills">
-          <span class="pill">Model Context Protocol</span><span class="pill">MCP servers</span>
-          <span class="pill">Agent skills</span><span class="pill">Context design</span>
-          <span class="pill">LLM-assisted delivery</span><span class="pill">Copilot / Claude Code</span>
-          <span class="pill">Dataform</span><span class="pill">ML pipelines</span>
-        </div>
+        <ul class="feat">
+          <li data-tech="MCP"><b>2 MCP servers, built from scratch</b>BigQuery and MongoDB exposed to AI clients over JSON-RPC stdio, read-only enforced in four layers.</li>
+          <li><b>8 agent skills</b>Repo-specific playbooks that keep generated code on-convention instead of plausible-looking.</li>
+          <li><b>Agent rulebooks</b>AGENTS.md, CLAUDE.md and Copilot instructions governing a production codebase.</li>
+          <li data-tech="Dataform"><b>ML data pipeline</b>BigQuery and Dataform, modelled in phases through to a serving layer.</li>
+        </ul>
       </div>
 
       <div class="skill-card reveal" data-d="1">
